@@ -124,7 +124,7 @@ A web-based volunteer management system consisting of a public website and an ad
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: **Add your LinkedIn profile here**
+- 💼 LinkedIn: **linkedin.com/in/ramah-alkhateeb**
 - 💻 GitHub: https://github.com/ramah202
 
 ---
